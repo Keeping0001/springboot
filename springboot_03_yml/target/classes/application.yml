@@ -1,0 +1,36 @@
+country: china
+province: guangdong
+city: shenzheng
+
+
+user:
+  name: zhangsan
+  age: 18
+
+like:
+  - game
+  - music
+  - play
+
+users:
+  - name: lisi
+    age: 20
+  - name: wangwu
+    age: 22
+
+server:
+  port: 8080
+
+baseDir: /user/liujingjing
+# 使用${属性名}引用数据
+tempDir: ${baseDir}/temp
+
+# 使用引号包裹的字符串，其中的转义字符可以生效
+tempDir2: "${baseDir}\temp \t2 \t3"
+
+datasource:
+  driver: com.mysql.jdbc.Driver
+  url: jdbc:mysql://localhost/springboot_db
+  username: root
+  password: 123456
+

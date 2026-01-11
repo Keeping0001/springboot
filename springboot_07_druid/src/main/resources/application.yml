@@ -1,0 +1,8 @@
+#下面这些内容是为了让MyBatis映射
+#指定Mybatis的Mapper文件
+spring:
+  datasource:
+    driver-class-name: com.alibaba.druid.proxy.DruidDriver
+    url: jdbc:mysql://localhost:3306/ssm_db?serverTimezone=UTC
+    name: root
+    password: root
